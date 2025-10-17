@@ -17,8 +17,8 @@ const ProductsGRid = ({ products }: Props) => {
                         {toggle ? (
                             <X className='h-6 w-6 font-bold' />
                         ) : (<MoreVertical className='h-6 w-6' />
-
                         )}
+                        <span className='sr-only'></span>
                     </button>
                 </div>
             </header>
